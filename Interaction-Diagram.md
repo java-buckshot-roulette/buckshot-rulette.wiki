@@ -1,1 +1,2 @@
-.
+# Sequence Diagram
+# Communication Diagram
