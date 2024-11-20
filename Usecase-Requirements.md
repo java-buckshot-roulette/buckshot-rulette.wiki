@@ -1,3 +1,4 @@
+# Usecase Requirements
 **벅샷 룰렛 (Player vs AI)**
 
 **유스케이스 명세 내용 정리**
